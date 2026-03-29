@@ -1,8 +1,7 @@
-import React from 'react';
 import scheduleData from '../data/schedule.json';
 import { MapPin, Clock } from 'lucide-react';
 
-const Schedule: React.FC = () => {
+const Schedule = () => {
   return (
     <section id="schedule" className="py-24 bg-dark-grey relative overflow-hidden">
       {/* Background Decor */}

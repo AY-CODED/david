@@ -1,14 +1,13 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import playersData from '../data/players.json';
 import PlayerCard from './PlayerCard';
-import type { Player } from './PlayerCard';
 import { Search } from 'lucide-react';
 
-const PlayerShowcase: React.FC = () => {
+const PlayerShowcase = () => {
   const [search, setSearch] = useState('');
-  const [filter, setFilter] = useState<'ALL' | 'ACTIVE' | 'LEGEND'>('ALL');
+  const [filter, setFilter] = useState('ALL');
 
-  const filteredPlayers = (playersData as Player[]).filter(player => {
+  const filteredPlayers = playersData.filter(player => {
     const matchesSearch = player.name.toLowerCase().includes(search.toLowerCase());
     const matchesFilter =
       filter === 'ALL' ||
@@ -42,7 +41,7 @@ const PlayerShowcase: React.FC = () => {
               />
             </div>
             <div className="flex bg-dark-grey p-1 rounded-full border border-white/5 w-full sm:w-auto">
-              {(['ALL', 'ACTIVE', 'LEGEND'] as const).map((opt) => (
+              {['ALL', 'ACTIVE', 'LEGEND'].map((opt) => (
                 <button
                   key={opt}
                   onClick={() => setFilter(opt)}

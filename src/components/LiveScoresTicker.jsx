@@ -1,7 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import scoresData from '../data/scores.json';
 
-const LiveScoresTicker: React.FC = () => {
+const LiveScoresTicker = () => {
   const [scores, setScores] = useState(scoresData);
 
   useEffect(() => {

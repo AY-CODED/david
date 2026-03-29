@@ -1,9 +1,9 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Menu, X, Play, Bell } from 'lucide-react';
 import LiveScoresTicker from './LiveScoresTicker';
 import { cn } from '../lib/utils';
 
-const Header: React.FC = () => {
+const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
