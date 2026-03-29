@@ -1,23 +1,8 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Heart, Trophy, TrendingUp, Zap } from 'lucide-react';
 import { cn } from '../lib/utils';
 
-export interface Player {
-  id: string;
-  name: string;
-  team: string;
-  number: string;
-  position: string;
-  image: string;
-  isLegacy: boolean;
-  stats: { ppg: string; rpg: string; apg: string };
-}
-
-interface PlayerCardProps {
-  player: Player;
-}
-
-const PlayerCard: React.FC<PlayerCardProps> = ({ player }) => {
+const PlayerCard = ({ player }) => {
   const [isLiked, setIsLiked] = useState(false);
 
   return (

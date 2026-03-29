@@ -1,7 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { X, User, Mail, Gamepad2, CheckCircle2 } from 'lucide-react';
 
-const JoinLeagueModal: React.FC = () => {
+const JoinLeagueModal = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [formData, setFormData] = useState({
@@ -16,7 +16,7 @@ const JoinLeagueModal: React.FC = () => {
     return () => document.removeEventListener('open-modal', handleOpen);
   }, []);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
     // Validate
     if (!formData.fullName || !formData.email) return;

@@ -1,8 +1,7 @@
-import React from 'react';
 import storeData from '../data/store.json';
 import { ShoppingBag, Star } from 'lucide-react';
 
-const Store: React.FC = () => {
+const Store = () => {
   return (
     <section id="store" className="py-24 bg-rich-black relative">
       <div className="container mx-auto px-4 lg:px-8">
