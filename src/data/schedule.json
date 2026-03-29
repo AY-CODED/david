@@ -1,0 +1,5 @@
+[
+  { "id": "1", "date": "APR 05", "game": "Warriors vs Lakers", "time": "8:00 PM EST", "location": "Chase Center" },
+  { "id": "2", "date": "APR 07", "game": "Celtics vs Bucks", "time": "7:30 PM EST", "location": "TD Garden" },
+  { "id": "3", "date": "APR 10", "game": "Suns vs Nuggets", "time": "9:00 PM EST", "location": "Footprint Center" }
+]

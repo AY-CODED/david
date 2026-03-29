@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "LeBron James",
+    "team": "Los Angeles Lakers",
+    "number": "23",
+    "position": "Forward",
+    "image": "https://images.unsplash.com/photo-1546510807-a929f20199d0?auto=format&fit=crop&q=80&w=500",
+    "isLegacy": false,
+    "stats": { "ppg": "25.7", "rpg": "7.3", "apg": "8.3" }
+  },
+  {
+    "id": "2",
+    "name": "Stephen Curry",
+    "team": "Golden State Warriors",
+    "number": "30",
+    "position": "Guard",
+    "image": "https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&q=80&w=500",
+    "isLegacy": false,
+    "stats": { "ppg": "26.4", "rpg": "4.5", "apg": "5.1" }
+  },
+  {
+    "id": "3",
+    "name": "Kobe Bryant",
+    "team": "Los Angeles Lakers",
+    "number": "24",
+    "position": "Guard",
+    "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&q=80&w=500",
+    "isLegacy": true,
+    "stats": { "ppg": "25.0", "rpg": "5.2", "apg": "4.7" }
+  }
+]

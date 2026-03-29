@@ -1,0 +1,5 @@
+[
+  { "id": "1", "name": "Authentic Home Jersey", "price": "120.00", "image": "https://images.unsplash.com/photo-1546510807-a929f20199d0?auto=format&fit=crop&q=80&w=300" },
+  { "id": "2", "name": "Classic 24 Jersey", "price": "150.00", "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&q=80&w=300" },
+  { "id": "3", "name": "Champion Warmup Jacket", "price": "85.00", "image": "https://images.unsplash.com/photo-1574673001865-4527bc36e5d7?auto=format&fit=crop&q=80&w=300" }
+]

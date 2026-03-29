@@ -1,0 +1,6 @@
+[
+  { "id": "1", "home": "LAL", "away": "GSW", "score": "102 - 98", "status": "LIVE Q3" },
+  { "id": "2", "home": "BOS", "away": "MIA", "score": "115 - 110", "status": "FINAL" },
+  { "id": "3", "home": "PHX", "away": "DAL", "score": "88 - 92", "status": "LIVE Q2" },
+  { "id": "4", "home": "MIL", "away": "PHI", "score": "124 - 118", "status": "FINAL" }
+]
